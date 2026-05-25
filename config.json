@@ -1,0 +1,16 @@
+{
+    "ollama": {
+        "use_model": false,
+        "model_name": "llama3.1:8b",
+        "temperature": 1.0,
+        "max_iterations": 20
+
+    },
+    "openai": {
+        "use_model": true,
+        "model_name": "qwen-plus",
+        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "temperature": 1.0,
+        "max_iterations": 20
+    }
+}
